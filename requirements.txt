@@ -1,0 +1,11 @@
+streamlit
+chromadb
+sentence-transformers
+pdfplumber
+requests
+beautifulsoup4
+trafilatura
+pandas
+python-dotenv
+google-genai
+playwright

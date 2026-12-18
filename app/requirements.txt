@@ -1,0 +1,7 @@
+streamlit
+chromadb
+sentence-transformers
+python-dotenv
+google-genai
+pydantic
+pysqlite3-binary; sys_platform == "linux"

@@ -1,0 +1,20 @@
+# Secrets & environment
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python / virtualenv
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# macOS & temporary Office lock files
+.DS_Store
+~$*
+*.tmp
+
+# Raw downloads & backups (not needed by deployed app)
+data/raw/
+data/processed/*.bak
+data/processed/parsed.jsonl
