@@ -2,6 +2,7 @@
 
 A Retrieval-Augmented Generation (RAG) prototype built for the INDMoney milestone assignment. It answers factual questions about four HDFC Mutual Fund equity schemes using only official HDFC AMC, SEBI, and AMFI public pages, with strict guardrails against investment advice, return calculations, out-of-scope funds, and personal identifiers (PII).
 
+- **Live App:** https://mutual-fund-faqs.streamlit.app
 - **Repository:** https://github.com/noor-prabh/mf-faq-bot
 - **Deployment:** Streamlit Community Cloud (`main` branch, entrypoint `app/ui.py`, Python 3.12 runtime)
 - **Snapshot Date:** `18 Dec 2026` (TER disclosure as of `16-Dec-2026`; KIM/SID PDFs dated `25 Nov 2026`; latest factsheet listed: `Nov 2026`)
